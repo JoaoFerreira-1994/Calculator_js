@@ -1,0 +1,13 @@
+@font-face {
+    font-family: 'Doto';
+    src: url('Doto-Black.eot');
+    src: url('Doto-Black.eot?#iefix') format('embedded-opentype'),
+        url('Doto-Black.woff2') format('woff2'),
+        url('Doto-Black.woff') format('woff'),
+        url('Doto-Black.ttf') format('truetype'),
+        url('Doto-Black.svg#Doto-Black') format('svg');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>joao_ferreira_trabalho_12</title>
+
+  <script src="js/funcoes.js" defer></script>
+  <script src="js/main.js" defer></script>
+
+  <!-- LOCAL CSS -->
+  <link rel="stylesheet" href="public/style.css">
+
+  <!-- fonte CSS -->
+  <link rel="stylesheet" href="public/fonte/doto.css">
+
+</head>
+<body>
+  <main>
+    <div class="fundo_calculadora">
+
+      <div>
+        <h1>Javascript</h1>
+        <br>
+      </div>
+
+      <div class="calculadora">
+        <div id="ecra"></div>
+        <div class="teclas">
+          <div class="linha">
+            <button onclick="operar('+')" class="botao_especial">+</button>
+            <button onclick="teclar('-')" onclick="operar('-')"  class="botao_especial">-</button>
+            <button onclick="operar('x')" class="botao_especial">x</button>
+            <button onclick="operar('÷')" class="botao_especial">÷</button>
+          </div>
+
+          <div class="linha">
+            <button onclick="teclar(6)">6</button>
+            <button onclick="teclar(7)">7</button>
+            <button onclick="teclar(8)">8</button>
+            <button onclick="teclar(9)">9</button>
+          </div>
+
+          <div class="linha">
+            <button onclick="teclar(2)">2</button>
+            <button onclick="teclar(3)">3</button>
+            <button onclick="teclar(4)">4</button>
+            <button onclick="teclar(5)">5</button>
+          </div>
+
+          <div class="linha">
+            <button onclick="teclar(1)">1</button>
+            <button onclick="teclar(0)">0</button>
+            <button onclick="teclar('.')" class="botao_especial">.</button>
+            <button onclick="limpar()" class="botao_red">C</button>
+          </div>
+
+          <div class="linha">
+            <button onclick="finalizar()" class="botao_especial medida_especial">=</button>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </main>
+</body>
+</html>
